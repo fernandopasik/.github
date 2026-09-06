@@ -12,6 +12,10 @@ format:
 	yamlfmt .
 	mdformat .
 
+format-check:
+	yamlfmt -lint .
+	mdformat --check .
+
 lint:
 	yamllint .
 	pymarkdownlnt scan -r --respect-gitignore .
