@@ -3,8 +3,8 @@
 ## Reporting Bugs or suggesting features
 
 Ensure the bug or feature has not been reported before searching by
-[searching](https://github.com/fernandopasik/github/issues) first. If no similar issue is found
-please submit a [new issue](https://github.com/fernandopasik/github/issues/new/choose).
+[searching](https://github.com/fernandopasik/.github/issues) first. If no similar issue is found
+please submit a [new issue](https://github.com/fernandopasik/.github/issues/new/choose).
 
 ## Submitting changes
 
