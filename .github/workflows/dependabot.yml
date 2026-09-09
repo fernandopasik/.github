@@ -1,6 +1,6 @@
 ---
 name: Dependabot
-# yamllint disable-line rule:truthy
+
 on: pull_request
 
 permissions:
