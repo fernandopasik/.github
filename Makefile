@@ -1,4 +1,4 @@
-verify: format lint hooks
+verify: format-check lint hooks
 
 venv:
 	@python -m venv .venv
