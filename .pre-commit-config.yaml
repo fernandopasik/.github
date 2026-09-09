@@ -12,6 +12,7 @@ repos:
     hooks:
       - id: conventional-pre-commit
         name: conventional-pre-commit
+        args: [--strict]
         entry: conventional-pre-commit
         language: system
         stages: [commit-msg]
