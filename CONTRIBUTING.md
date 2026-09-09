@@ -20,4 +20,4 @@ please submit a [new issue](https://github.com/fernandopasik/.github/issues/new/
 ## Styleguides
 
 - Git commit messages follow the
-  [conventional commits rules](https://github.com/conventional-changelog/commitlint/tree/master/%40commitlint/config-conventional#rules).
+  [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
