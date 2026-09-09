@@ -11,6 +11,7 @@ jobs:
   auto-review:
     name: Auto review
     runs-on: ubuntu-slim
+    if: github.actor == 'dependabot[bot]'
     steps:
       - name: Checkout
         uses: actions/checkout@v6
