@@ -1,3 +1,4 @@
+conventional-pre-commit==4.5.0
 google-yamlfmt==0.21.0
 mdformat==1.0.0
 mdformat-front-matters==2.2.0
