@@ -16,9 +16,9 @@ format-check:
 	yamlfmt -lint .
 	mdformat --check .
 
+hooks:
+	pre-commit run --all-files
+
 lint:
 	yamllint .
 	pymarkdownlnt scan -r --respect-gitignore .
-
-hooks:
-	pre-commit run --all-files
