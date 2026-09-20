@@ -10,11 +10,14 @@ issue is found please submit a [new issue](../../issues/new/choose).
 1. Fork the project
 2. Create a new branch
 3. Commit your proposed changes
-4. Consider adding test cases for any new functionality
-5. Submit a pull request
-6. Please add a clear description of the problem and solution
-7. Include any related issue number
-8. Please ensure the PR passes the automated checks
+4. Submit a pull request
+
+Your pull request should:
+
+- Include a clear description of the problem and solution
+- Reference any related issue number
+- Add test cases for any new functionality, when possible
+- Pass the automated checks
 
 ## Styleguides
 
