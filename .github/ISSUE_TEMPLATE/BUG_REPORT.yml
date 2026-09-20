@@ -18,7 +18,7 @@ body:
       options:
         - label: I have searched the existing issues and this bug has not been reported yet.
           required: true
-        - label: I can reproduce this bug with the latest released version.
+        - label: I can reproduce this bug with the latest version or the default branch.
           required: true
 
   - type: textarea
@@ -47,7 +47,7 @@ body:
       required: true
 
   - type: textarea
-    id: reproduction
+    id: steps
     attributes:
       label: Steps to reproduce
       description: The minimal steps needed to reproduce the bug.
@@ -59,7 +59,7 @@ body:
       required: true
 
   - type: input
-    id: repo
+    id: reproduction
     attributes:
       label: Reproduction link
       description: A link to a minimal repository, sandbox or gist that reproduces the bug.
