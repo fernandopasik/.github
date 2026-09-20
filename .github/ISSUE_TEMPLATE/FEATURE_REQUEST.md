@@ -1,7 +1,7 @@
 ---
 name: 🧪 Feature Request
 about: There's a problem not solved yet and here's how to implement a solution.
-labels: feature
+labels: enhancement
 ---
 
 # Feature Request
