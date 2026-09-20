@@ -52,9 +52,9 @@ body:
       label: Steps to reproduce
       description: The minimal steps needed to reproduce the bug.
       placeholder: |
-        1. <!-- First step to reproduce the bug -->
-        2. <!-- Second step -->
-        3. <!-- Third step -->
+        1. Install ...
+        2. Run ...
+        3. See error ...
     validations:
       required: true
 
