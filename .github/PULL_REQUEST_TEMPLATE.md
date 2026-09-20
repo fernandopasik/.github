@@ -20,4 +20,9 @@ Please add any information relevant on context that could help the review.
 
 Closes #
 
-<!-- **All github checks must pass** before the PR can be reviewed. -->
+## Checklist
+
+- [ ] The PR title follows [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
+- [ ] It references a related issue
+- [ ] Tests are added for new functionality, when possible
+- [ ] The automated checks pass
