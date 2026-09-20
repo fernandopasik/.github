@@ -1,0 +1,114 @@
+---
+name: 🐛 Bug Report
+description: Something isn't working as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report a bug!
+
+        **Security issues:** do not report vulnerabilities here. Use the repository's
+        **Security** tab to report them privately.
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      options:
+        - label: I have searched the existing issues and this bug has not been reported yet.
+          required: true
+        - label: I can reproduce this bug with the latest released version.
+          required: true
+
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: Provide a general summary of the issue.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: A description of what was expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: |
+        A description of what actually happened. Add screenshots if they help explain the problem.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: The minimal steps needed to reproduce the bug.
+      placeholder: |
+        1. <!-- First step to reproduce the bug -->
+        2. <!-- Second step -->
+        3. <!-- Third step -->
+    validations:
+      required: true
+
+  - type: input
+    id: repo
+    attributes:
+      label: Reproduction link
+      description: A link to a minimal repository, sandbox or gist that reproduces the bug.
+      placeholder: https://
+    validations:
+      required: false
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The version where the bug happens.
+      placeholder: 1.2.3
+    validations:
+      required: false
+
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Runtime, browser and operating system, as applicable.
+      placeholder: |
+        - OS: macOS 27
+        - Runtime: Node.js 26
+        - Browser: Chrome 159
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant log output or error messages. It is formatted as code automatically.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Possible solution
+      description: Not obligatory, but helpful to suggest a fix or the cause of the bug.
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any other context about the problem.
+    validations:
+      required: false
