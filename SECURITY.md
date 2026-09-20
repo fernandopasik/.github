@@ -10,7 +10,7 @@ Only the latest released version receives security fixes.
 requests.**
 
 Report them privately using the **Report a vulnerability** button in the repository's **Security**
-tab ([direct link](../../security/advisories/new)).
+tab.
 
 Please include as much of the following as you can:
 
