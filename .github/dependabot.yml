@@ -4,12 +4,12 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 1
     schedule:
       interval: weekly
 
   - package-ecosystem: pip
     directory: /
-    open-pull-requests-limit: 0
+    open-pull-requests-limit: 1
     schedule:
       interval: weekly
