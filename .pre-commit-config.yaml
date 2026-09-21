@@ -1,14 +1,6 @@
 ---
 default_install_hook_types: [commit-msg, pre-commit, pre-push]
 repos:
-  - repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v6.0.0
-    hooks:
-      - id: end-of-file-fixer
-      - id: mixed-line-ending
-        args: [--fix=lf]
-      - id: requirements-txt-fixer
-      - id: trailing-whitespace
   - repo: local
     hooks:
       - id: check-added-large-files
@@ -35,17 +27,38 @@ repos:
         entry: conventional-pre-commit
         language: system
         stages: [commit-msg]
+      - id: end-of-file-fixer
+        name: fix end of files
+        entry: end-of-file-fixer
+        language: system
+        types: [text]
       - id: mdformat
         name: mdformat
         entry: mdformat
         language: system
         types: [markdown]
+      - id: mixed-line-ending
+        name: mixed line ending
+        args: [--fix=lf]
+        entry: mixed-line-ending
+        language: system
+        types: [text]
       - id: pymarkdownlnt
         name: pymarkdownlnt
         args: [scan]
         entry: pymarkdownlnt
         language: system
         types: [markdown]
+      - id: requirements-txt-fixer
+        name: fix requirements.txt
+        entry: requirements-txt-fixer
+        language: system
+        files: requirements.*\.txt$
+      - id: trailing-whitespace
+        name: trim trailing whitespace
+        entry: trailing-whitespace-fixer
+        language: system
+        types: [text]
       - id: yamlfmt
         name: yamlfmt
         entry: yamlfmt
