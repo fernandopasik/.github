@@ -3,13 +3,17 @@ version: 2
 
 updates:
   - package-ecosystem: github-actions
+    cooldown:
+      default-days: 7
     directory: /
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 3
     schedule:
       interval: weekly
 
   - package-ecosystem: pip
+    cooldown:
+      default-days: 7
     directory: /
-    open-pull-requests-limit: 1
+    open-pull-requests-limit: 3
     schedule:
       interval: weekly
