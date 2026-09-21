@@ -4,10 +4,6 @@ repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
     hooks:
-      - id: check-added-large-files
-      - id: check-case-conflict
-      - id: check-merge-conflict
-      - id: check-yaml
       - id: end-of-file-fixer
       - id: mixed-line-ending
         args: [--fix=lf]
@@ -15,6 +11,24 @@ repos:
       - id: trailing-whitespace
   - repo: local
     hooks:
+      - id: check-added-large-files
+        name: check for added large files
+        entry: check-added-large-files
+        language: system
+      - id: check-case-conflict
+        name: check for case conflicts
+        entry: check-case-conflict
+        language: system
+      - id: check-merge-conflict
+        name: check for merge conflicts
+        entry: check-merge-conflict
+        language: system
+        types: [text]
+      - id: check-yaml
+        name: check yaml
+        entry: check-yaml
+        language: system
+        types: [yaml]
       - id: conventional-pre-commit
         name: conventional-pre-commit
         args: [--strict]
