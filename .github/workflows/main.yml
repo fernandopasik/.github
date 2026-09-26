@@ -33,6 +33,8 @@ jobs:
         uses: fernandopasik/actions/setup-python@main
       - name: Check Hooks
         run: make hooks
+        env:
+          SKIP: mdformat,pymarkdownlnt,yamlfmt,yamllint
 
   check-format:
     name: Check Format
