@@ -1,10 +1,3 @@
-<!--
-**IMPORTANT**:
-Please do not create a Pull Request **without creating an issue first** so it can be discussed.
-
-Indicate which issue is being closed with this pull request.
--->
-
 # Description
 
 <!--
@@ -17,6 +10,8 @@ Please add any information relevant on context that could help the review.
 - test plan
 - commands
 -->
+
+<!-- Every pull request needs an issue. Add its number below. -->
 
 Closes #
 
