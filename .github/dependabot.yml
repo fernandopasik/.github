@@ -3,6 +3,9 @@ version: 2
 
 updates:
   - package-ecosystem: github-actions
+    commit-message:
+      prefix: ci
+      include: scope
     cooldown:
       default-days: 7
     directory: /
@@ -11,6 +14,9 @@ updates:
       interval: weekly
 
   - package-ecosystem: pip
+    commit-message:
+      prefix: build
+      include: scope
     cooldown:
       default-days: 7
     directory: /
