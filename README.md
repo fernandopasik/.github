@@ -1,7 +1,9 @@
 # GitHub Defaults
 
+🏥
 [Default community health files](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/creating-a-default-community-health-file)
-for all my repositories.
+are a set of predefined files that provide guidance and templates for maintaining a healthy and
+collaborative open source project.
 
 <!-- BADGES - START -->
 
