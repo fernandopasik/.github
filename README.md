@@ -14,4 +14,4 @@ collaborative open source project.
 
 ## License
 
-MIT (c) 2021 [Fernando Pasik](https://fernandopasik.com)
+[MIT](LICENSE) © 2021 [Fernando Pasik](https://fernandopasik.com)
