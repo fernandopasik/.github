@@ -2,7 +2,7 @@
 
 ## Supported versions
 
-Only the latest released version receives security fixes.
+Only the latest version or the default branch receives security fixes.
 
 ## Reporting a vulnerability
 
