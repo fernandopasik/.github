@@ -1,6 +1,9 @@
 # Contributing
 
-## Reporting Bugs or suggesting features
+Please follow the [Code of Conduct](CODE_OF_CONDUCT.md) when taking part in this project. To report
+a security vulnerability, follow the [security policy](SECURITY.md) instead of opening an issue.
+
+## Reporting bugs or suggesting features
 
 Ensure the bug or feature has not been reported by [searching](../../issues) first. If no similar
 issue is found please submit a [new issue](../../issues/new/choose).
@@ -22,7 +25,7 @@ Your pull request should:
 - Add test cases for any new functionality, when possible
 - Pass the automated checks
 
-## Styleguides
+## Style guides
 
-- Git commit messages follow the
+- Commit messages and pull request titles follow the
   [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/) specification.
