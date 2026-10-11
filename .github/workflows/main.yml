@@ -22,18 +22,6 @@ jobs:
       - name: Setup Python
         uses: fernandopasik/actions/setup-python@main
 
-  check-commits:
-    name: Check Commits
-    runs-on: ubuntu-slim
-    if: >-
-      github.event_name == 'pull_request' &&
-      github.event.pull_request.user.login != 'dependabot[bot]'
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v7
-      - name: Check Conventional Commits
-        uses: fernandopasik/actions/pr-conventional-commits@main
-
   check-hooks:
     name: Check Hooks
     runs-on: ubuntu-slim

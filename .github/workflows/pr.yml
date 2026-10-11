@@ -1,0 +1,38 @@
+---
+name: Pull Request
+
+on:
+  pull_request:
+    types: [opened, edited, reopened, synchronize]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  auto-review:
+    name: Auto review
+    runs-on: ubuntu-slim
+    if: >-
+      github.event.pull_request.user.login == 'dependabot[bot]' &&
+      github.event.action != 'edited'
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - name: Auto Review
+        uses: fernandopasik/actions/auto-review@main
+
+  check-commits:
+    name: Check Commits
+    runs-on: ubuntu-slim
+    if: github.event.pull_request.user.login != 'dependabot[bot]'
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Check Conventional Commits
+        uses: fernandopasik/actions/pr-conventional-commits@main
