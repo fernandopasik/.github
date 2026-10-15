@@ -13,6 +13,25 @@ repos:
         name: check for case conflicts
         entry: check-case-conflict
         language: system
+      - id: check-dependabot
+        name: check dependabot config
+        args: [--builtin-schema, vendor.dependabot]
+        entry: check-jsonschema
+        language: system
+        files: ^\.github/dependabot\.ya?ml$
+      - id: check-github-issue-forms
+        name: check github issue forms
+        args: [--builtin-schema, vendor.github-issue-forms]
+        entry: check-jsonschema
+        language: system
+        files: ^\.github/ISSUE_TEMPLATE/[^/]+\.ya?ml$
+        exclude: ^\.github/ISSUE_TEMPLATE/config\.ya?ml$
+      - id: check-github-workflows
+        name: check github workflows
+        args: [--builtin-schema, vendor.github-workflows]
+        entry: check-jsonschema
+        language: system
+        files: ^\.github/workflows/[^/]+\.ya?ml$
       - id: check-merge-conflict
         name: check for merge conflicts
         args: [--assume-in-merge]
