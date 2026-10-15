@@ -82,9 +82,9 @@ body:
       label: Environment
       description: Runtime, browser and operating system, as applicable.
       placeholder: |
-        - OS: macOS 27
-        - Runtime: Node.js 26
-        - Browser: Chrome 159
+        - OS and version:
+        - Runtime and version:
+        - Browser and version:
     validations:
       required: false
 
