@@ -26,6 +26,7 @@ this repository (see
 | [FEATURE_REQUEST.yml](.github/ISSUE_TEMPLATE/FEATURE_REQUEST.yml) | Feature request issue form              |
 | [PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md)      | Pull request description and checklist  |
 | [SECURITY.md](SECURITY.md)                                        | How to report vulnerabilities privately |
+| [SUPPORT.md](SUPPORT.md)                                          | Where to get help and ask questions     |
 
 To override one of them, add a file with the same name to the repository's root, `docs/` or
 `.github/` folder.
