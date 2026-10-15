@@ -19,6 +19,11 @@ repos:
         entry: check-merge-conflict
         language: system
         types: [text]
+      - id: check-toml
+        name: check toml
+        entry: check-toml
+        language: system
+        types: [toml]
       - id: check-yaml
         name: check yaml
         entry: check-yaml
@@ -30,6 +35,11 @@ repos:
         entry: conventional-pre-commit
         language: system
         stages: [commit-msg]
+      - id: detect-private-key
+        name: detect private key
+        entry: detect-private-key
+        language: system
+        types: [text]
       - id: end-of-file-fixer
         name: fix end of files
         entry: end-of-file-fixer
